@@ -7,4 +7,4 @@ Don't forget to set JAVA_HOME Environment Variable, you can do it by following c
 1. Open your terminal and execute `sudo nano /etc/environment`
 2. At the end of this file, add the following line, making sure to replace the highlighted path with your own copied path. `JAVA_HOME="/usr/lib/jvm/java-8-oracle"` then save your changes(It is not just ctrl+s, you need to use custom command for nano)
 3. Reload configuration by this command `source /etc/environment`
-4. Verify if evething is ok with `echo $JAVA_HOME`
+4. Verify if everything is ok with `echo $JAVA_HOME`
