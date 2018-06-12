@@ -3,7 +3,7 @@
 
 Welcome to the Delta Source Internship wiki!!
 
-If you are Delta source trainee this right place for you. In this wiki, you should find all inforamtion that you need.
+If you are Delta source trainee this is right place for you. In this wiki, you should find all information that you need.
 
 1. [Install Ubuntu](https://github.com/stefanangelov/Delta-Source-Internship/wiki/How-to-install-Ubuntu)
 2. [Install Java](https://github.com/stefanangelov/Delta-Source-Internship/wiki/How-to-install-Java--on-Ubuntu-OS)
